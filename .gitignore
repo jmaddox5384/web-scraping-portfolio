@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+scraper-env/
+
+# Data files
+*.csv
+*.json
+data/
+logs/
+
+# IDE
+.vscode/
